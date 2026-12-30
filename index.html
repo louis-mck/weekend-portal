@@ -33,7 +33,7 @@
 <header class="topbar">
   <div class="container nav-inner">
     <a class="brand" href="#top" aria-label="Trip home"><span class="brand-mark">✦</span><span id="brand-text">WEEKEND</span></a>
-    <nav aria-label="Main navigation"><a href="#itinerary">Itinerary</a><a href="#bookings">Bookings</a><a href="#places">Map</a><a href="#budget">Budget</a></nav>
+    <nav aria-label="Main navigation"><a href="#itinerary">Itinerary</a><a href="#bookings">Bookings</a><a href="#places">Map</a></nav>
     <div class="nav-actions"><button class="share" id="share" type="button">Share trip ↗</button><button id="lock-button" class="lock-btn" type="button">Lock</button></div>
   </div>
 </header>
@@ -59,7 +59,6 @@
     <div><span>DATES</span><strong id="trip-dates"></strong></div>
     <div><span>THE GROUP</span><strong id="trip-group"></strong></div>
     <div><span>HOME BASE</span><strong id="trip-hotel"></strong></div>
-    <div><span>SPENDING TARGET</span><strong id="trip-budget"></strong></div>
   </div></section>
   <div class="container content">
     <section id="itinerary" class="section" aria-labelledby="itinerary-heading">
@@ -91,13 +90,10 @@
         <label for="location-picker">Choose a place</label><select id="location-picker"></select>
         <h3 id="place-name"></h3><p class="muted" id="place-address"></p>
         <a class="outlined-btn" id="map-open" href="#" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>
+        <a class="text-link" id="map-apple" hidden target="_blank" rel="noopener noreferrer">Open in Apple Maps ↗</a>
         <a class="text-link" id="map-walk" href="#" target="_blank" rel="noopener noreferrer">Walking directions from hotel ↗</a>
         <p class="small" id="map-note"></p><button class="outlined-btn map-load" id="load-map">Load interactive map</button>
       </div><div class="map-display"><iframe id="map-frame" title="Map of selected location" loading="lazy" referrerpolicy="no-referrer" allowfullscreen hidden></iframe><div class="map-fallback">Load the map to send the selected place to Google Maps, or use the directions links.</div></div></div>
-    </section>
-    <section class="section" id="budget">
-      <div class="section-heading"><div><span class="kicker">PER PERSON</span><h2>Budget guide</h2></div><p class="muted">Planning allowances, not final charges.</p></div>
-      <div class="panel budget-panel"><div class="budget-total"><div><p class="kicker">ESTIMATED TOTAL</p><strong id="budget-total">—</strong></div><div><p class="kicker">TARGET</p><strong class="budget-target" id="budget-target"></strong></div></div><div id="budget-rows" class="budget-rows"></div><p class="small">Actual costs are blank until confirmed. Update the budget as we go.</p></div>
     </section>
   </div>
 </main>
