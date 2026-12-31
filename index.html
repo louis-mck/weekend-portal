@@ -72,7 +72,7 @@
             <h3 id="hotel-name"></h3><p class="muted">Our home for the weekend</p>
             <p id="hotel-address"></p><p class="small" id="hotel-note"></p>
             <a id="hotel-directions" class="outlined-btn" target="_blank" rel="noopener noreferrer">Get directions ↗</a>
-            <a id="hotel-url" class="text-link" target="_blank" rel="noopener noreferrer">Hotel details ↗</a>
+            
           </article>
           <article class="panel highlight-card" hidden><span class="kicker" id="highlight-day"></span><h3 id="highlight-title"></h3><div class="highlight-time"></div><span id="highlight-status"></span><p id="highlight-note"></p><a class="text-link" href="#itinerary" id="cruise-jump">See the plan ↓</a></article>
           <article class="panel groom-card" id="groom-card" hidden><img id="groom-photo" alt="Group photo"><h3 id="groom-label">The guest of honour</h3></article>
@@ -89,15 +89,16 @@
       <div class="panel map-panel"><div class="map-info">
         <label for="location-picker">Choose a place</label><select id="location-picker"></select>
         <h3 id="place-name"></h3><p class="muted" id="place-address"></p>
-        <a class="outlined-btn" id="map-open" href="#" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>
-        <a class="text-link" id="map-apple" hidden target="_blank" rel="noopener noreferrer">Open in Apple Maps ↗</a>
+        <a class="outlined-btn" id="map-open" href="#" target="_blank" rel="noopener noreferrer">Open map ↗</a>
+        
         <a class="text-link" id="map-walk" href="#" target="_blank" rel="noopener noreferrer">Walking directions from hotel ↗</a>
         <p class="small" id="map-note"></p><button class="outlined-btn map-load" id="load-map">Load interactive map</button>
-      </div><div class="map-display"><iframe id="map-frame" title="Map of selected location" loading="lazy" referrerpolicy="no-referrer" allowfullscreen hidden></iframe><div class="map-fallback">Load the map to send the selected place to Google Maps, or use the directions links.</div></div></div>
+      </div><div class="map-display"><iframe id="map-frame" title="Map of selected location" loading="lazy" referrerpolicy="no-referrer" allowfullscreen hidden></iframe><div class="map-fallback">Load the interactive map, or use the map links.</div></div></div>
     </section>
   </div>
 </main>
 <footer><div class="container footer-inner"><div><span class="brand" id="footer-brand">WEEKEND</span><p id="footer-copy"></p></div><div><a href="editor.html">Edit itinerary</a><a href="#top">Back to top ↑</a></div></div></footer>
+<aside id="archive-pop" class="archive-pop" aria-label="Hidden photo" hidden><button type="button" id="archive-close" aria-label="Close photo">×</button><img id="archive-photo" alt="A photo from the stag archives"><p id="archive-caption"></p></aside>
 <div id="toast" class="toast" role="status" hidden></div>
 </div>
 </body></html>
